@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  @apply bg-gray-50;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md p-6;
+}
+
+.widget-title {
+  @apply text-lg font-medium text-gray-700 mb-4;
+}
+
+.widget-subtitle {
+  @apply text-sm text-gray-500 mb-2;
+}
+
+.trend-up {
+  @apply text-green-500;
+}
+
+.trend-down {
+  @apply text-red-500;
+}
+
+.btn-primary {
+  @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-md transition-colors;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-2 px-4 rounded-md transition-colors;
+}
+
+.input-field {
+  @apply w-full p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none;
+}
+
+.form-group {
+  @apply mb-4;
+}
+
+.label {
+  @apply block text-sm font-medium text-gray-700 mb-1;
+}
